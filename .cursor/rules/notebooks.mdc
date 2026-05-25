@@ -1,0 +1,31 @@
+---
+description: Local notebooks — course lab exercises (not Colab setup checks)
+globs: notebooks/**/*
+alwaysApply: false
+---
+
+# Local notebooks (`notebooks/`)
+
+## Role in the program
+
+- **Setup / Colab check** lives in Google Colab (`primer_workspace_check`) — not required in this folder yet.
+- **`notebooks/` here** = where you **implement Labs & Practice** after setup (text, clean, counts, plots, etc.).
+- Before adding cells for a lab, the agent should skim the matching `*_unlocked.pdf` under:
+  `G:\My Drive\1. Self Improvement\2. Python Super Quant\The Data Scientist\Labs & Practice\`
+
+## Structure
+
+- Name files by lab when possible (e.g. `text_exploration.ipynb`).
+- Markdown cell: lab name, learning targets, link to course PDF section.
+- One **concept per section**; `# TODO:` cells before solutions.
+- Use the **`ds_primer`** venv (or whatever Jon activated) — not system Python.
+
+## When editing
+
+- Explain each new cell; max ~15–20 lines per step unless Jon wants the full notebook.
+- On errors: decode the traceback, then one fix.
+- Cross-check **https://github.com/yhilpisch/tdscode** if the lab references repo files.
+
+## Pace
+
+- Match the **current unlocked PDF** — do not jump ahead to later labs unless Jon asks.

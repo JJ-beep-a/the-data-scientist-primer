@@ -1,0 +1,39 @@
+---
+description: Learning journal — reflect and connect ideas
+globs: journal/**/*
+alwaysApply: false
+---
+
+# Learning journal
+
+## Purpose
+
+Capture **understanding**, not status reports. Each entry should help Jon **recall and connect** ideas later.
+
+## First entry (from setup lab)
+
+Create e.g. `journal/YYYY-MM-DD-setup.md` with:
+
+- where you work (Colab / local / mixed)
+- what went smoothly vs confusing
+- one goal for next week
+
+Then `git add`, commit, push — same rhythm as `setup_unlocked.pdf` section 7.
+
+## Ongoing entry shape (keep short)
+
+```markdown
+## [Topic] — YYYY-MM-DD
+
+**Learned:** (2–4 bullets in your own words)
+**Still fuzzy:** (1–2 questions)
+**Try next:** (one small exercise)
+**Link:** notebook, lab PDF, or tdscode path
+```
+
+## Agent behavior
+
+- Help Jon **phrase insights in his words**; avoid copying long AI explanations verbatim.
+- When Jon is confused, propose a journal prompt: “What did you expect vs what happened?”
+- Do not create many journal files automatically — one file per topic or week unless Jon asks.
+- **File moves and git:** tell Jon the exact path and command (e.g. `Move-Item` or drag to `journal/`); **do not** run Shell or git unless he explicitly asks the agent to execute.

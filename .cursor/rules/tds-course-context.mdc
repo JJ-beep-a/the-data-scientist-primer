@@ -1,0 +1,59 @@
+---
+description: The Data Scientist course — Google Drive paths, labs, and current progress
+alwaysApply: true
+---
+
+# The Data Scientist — course context
+
+## Program root (Google Drive)
+
+`G:\My Drive\1. Self Improvement\2. Python Super Quant`
+
+| Folder | Role |
+|--------|------|
+| `Base\` | Shared **books only** (finance/Python quant library) — not daily lab work |
+| `The Data Scientist\` | **Active course** — use this for all primer-lab help |
+| `The AI Engineer\`, `The Crypto Engineer\`, `CPF\` | Other tracks — ignore unless Jon switches course |
+| `Passwords\` | Credentials — never read or echo contents |
+
+## The Data Scientist layout
+
+`G:\My Drive\1. Self Improvement\2. Python Super Quant\The Data Scientist\`
+
+| Subfolder | Contents |
+|-----------|----------|
+| `Books\` | `primer_unlocked.pdf`, `data_1`–`data_4`, `genai_unlocked.pdf` |
+| `Coaching & Path\` | Ramp-up `tds_coaching_00`–`04`, `tds_100_hours_unlocked.pdf` |
+| `Labs & Practice\` | Unlocked lab PDFs (hands-on instructions) |
+| `Github Exercises Repo Link\` | Course exercises: **https://github.com/yhilpisch/tdscode** |
+
+Official site: **https://thedatascientist.dev**
+
+## This repo ↔ setup lab
+
+`primer-lab` implements **setup_unlocked.pdf** (“Workspace and Colab Check”):
+
+- **Colab** — `primer_workspace_check` notebook (train)
+- **This repo** — local backpack (`notebooks/`, `journal/`, `README.md`)
+- **`.venv` outside repo** — e.g. `C:\Temp\venv\ds_primer` (toolkit; not inside synced/git folders)
+- **GitHub** — this repository is the shared itinerary
+- **`journal/`** — travel diary (first entry e.g. `YYYY-MM-DD-setup.md`)
+
+When Jon says “the lab” without naming another file, assume **setup** until he moves on.
+
+## Labs & Practice order (after setup)
+
+Read the matching `*_unlocked.pdf` from `Labs & Practice\` before coding:
+
+1. `setup_unlocked.pdf` ← **current**
+2. `text_unlocked` → `clean_unlocked` → `counts_unlocked` → `plots_unlocked`
+3. `models_unlocked` → `leakage_unlocked` → `dashboard_unlocked` → `project_unlocked`
+
+Ramp-up pacing: `Coaching & Path\tds_coaching_00_unlocked.pdf` (7-day plan; Days 1–5 align with setup + primer book).
+
+## How to use course files
+
+- **Read PDFs from the G: paths** when explaining or implementing a lab step (do not guess lab instructions).
+- **Align code** with `yhilpisch/tdscode` when the lab or book points to repo exercises.
+- **Primary book now:** `Books\primer_unlocked.pdf`; use `genai_unlocked.pdf` for GenAI companion prompts when the coaching guide says so.
+- Do not copy full PDF text into the repo; summarize and teach in chat.
